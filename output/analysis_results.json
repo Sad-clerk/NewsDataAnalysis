@@ -1,0 +1,13 @@
+{
+  "initial_rows": 209527,
+  "duplicates_removed": 13,
+  "rows_after_cleaning": 209514,
+  "missing_categories_removed": 0,
+  "empty_author_fields": 37405,
+  "unparsed_author_byline": 3355,
+  "articles_with_author_count": 168754,
+  "category_count": 42,
+  "spearman_rho": -0.1381573616400616,
+  "spearman_one_sided_p_value": 0.8085420328164701,
+  "overall_average_authors": 1.0456937317041375
+}
